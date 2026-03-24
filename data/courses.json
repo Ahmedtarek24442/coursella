@@ -1,0 +1,998 @@
+[
+  {
+    "id": 1,
+    "title": "HTML Fundamentals",
+    "description": "Learn the basics of HTML and web structure",
+    "category": "frontend",
+    "image": "../assets/what-is-html-jpg.webp",
+    "icon": "<i class=\"fa-solid fa-code text-primary fs-1\"></i>",
+    "price": "$29.99",
+    "lessons": [
+      {
+        "id": 1,
+        "title": "Lesson 1: Introduction to HTML",
+        "description": "Learn the basics of HTML structure and syntax",
+        "content": "<p>Welcome to HTML Fundamentals! HTML (Hypertext Markup Language) is the standard language used to create web pages. It describes the structure of a web page semantically and originally included cues for the appearance of the document.</p> <p>HTML elements are the building blocks of HTML pages. With HTML constructs, images and other objects, such as interactive forms, may be embedded into the rendered page.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      },
+      {
+        "id": 2,
+        "title": "Lesson 2: HTML Elements",
+        "description": "Understanding different HTML elements and their usage",
+        "content": "<p>In this lesson, we will explore the most commonly used HTML elements. Elements like &lt;h1&gt; to &lt;h6&gt; define headings, while &lt;p&gt; defines a paragraph.</p> <p>You will learn how to create lists using &lt;ul&gt; (unordered), &lt;ol&gt; (ordered), and &lt;li&gt; (list items). We will also cover links using the &lt;a&gt; tag and images using the &lt;img&gt; tag, which are crucial for navigating the web and displaying media.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      },
+      {
+        "id": 3,
+        "title": "Lesson 3: Forms and Inputs",
+        "description": "Creating interactive forms and input fields",
+        "content": "<p>Forms are used to collect user input. The &lt;form&gt; element is used to create an HTML form for user input. It contains various form elements, such as text fields, checkboxes, radio buttons, submit buttons, and more.</p> <p>We'll dive into the &lt;input&gt; element, which is the most important form element. We'll explore different input types like text, password, radio, checkbox, and submit, allowing you to build robust data collection interfaces.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      },
+      {
+        "id": 4,
+        "title": "Lesson 4: Semantic HTML",
+        "description": "Using semantic elements for better accessibility",
+        "content": "<p>Semantic HTML introduces tags that have meaning, such as &lt;article&gt;, &lt;aside&gt;, &lt;details&gt;, &lt;figcaption&gt;, &lt;figure&gt;, &lt;footer&gt;, &lt;header&gt;, &lt;main&gt;, &lt;mark&gt;, &lt;nav&gt;, &lt;section&gt;, etc.</p> <p>Using these elements instead of generic &lt;div&gt; tags greatly improves accessibility for screen readers and helps search engines better understand the structure and content of your web pages.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      }
+    ],
+    "quiz": {
+      "questions": [
+        {
+          "question": "What is the main purpose of HTML Fundamentals?",
+          "options": [
+            "To learn development skills",
+            "To cook food",
+            "To build a house",
+            "To fly an airplane"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Which of the following is true?",
+          "options": [
+            "This is a correct statement",
+            "This is an incorrect statement",
+            "None of the above",
+            "All of the above"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "How long does it take to master this topic?",
+          "options": [
+            "A few days",
+            "A few weeks depending on effort",
+            "It is impossible",
+            "One minute"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What is the next step after finishing this course?",
+          "options": [
+            "Stop learning",
+            "Practice and build projects",
+            "Forget everything",
+            "Sleep"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "title": "CSS Mastery",
+    "description": "Master CSS styling and responsive design",
+    "category": "frontend",
+    "image": "../assets/CSS.jpg",
+    "icon": "<i class=\"fa-solid fa-code text-primary fs-1\"></i>",
+    "price": "$34.99",
+    "lessons": [
+      {
+        "id": 1,
+        "title": "Lesson 1: CSS Basics",
+        "description": "Introduction to CSS styling and selectors",
+        "content": "<p>CSS (Cascading Style Sheets) is the language we use to style an HTML document. CSS describes how HTML elements should be displayed on screen, paper, or in other media. It saves a lot of work since it can control the layout of multiple web pages all at once.</p> <p>You'll learn about basic selectors (element, id, class) and how the cascade works to determine which styles are applied when multiple rules target the same element.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      },
+      {
+        "id": 2,
+        "title": "Lesson 2: Flexbox Layout",
+        "description": "Mastering flexible box layouts",
+        "content": "<p>The Flexible Box Layout Module, makes it easier to design flexible responsive layout structure without using float or positioning. It aims at providing a more efficient way to lay out, align and distribute space among items in a container, even when their size is unknown and/or dynamic.</p> <p>We will cover flex containers, flex items, and key properties like justify-content, align-items, and flex-wrap.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      },
+      {
+        "id": 3,
+        "title": "Lesson 3: Grid System",
+        "description": "Creating responsive layouts with CSS Grid",
+        "content": "<p>CSS Grid Layout excels at dividing a page into major regions or defining the relationship in terms of size, position, and layer, between parts of a control built from HTML primitives. Grid Layout gives us a method of creating grid structures that are described in CSS and not in HTML.</p> <p>You will learn how to define template rows and columns, place items along grid lines, and create complex two-dimensional layouts with ease.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      },
+      {
+        "id": 4,
+        "title": "Lesson 4: Animations",
+        "description": "Adding smooth transitions and animations",
+        "content": "<p>CSS transitions allows you to change property values smoothly, over a given duration. CSS animations allow animation of most HTML elements without using JavaScript or Flash!</p> <p>We'll create @keyframes rules to describe the state of the animation at different stages, and learn how to control the animation timing, delay, and iteration counts for polished interfaces.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      }
+    ],
+    "quiz": {
+      "questions": [
+        {
+          "question": "What is the main purpose of CSS Mastery?",
+          "options": [
+            "To learn development skills",
+            "To cook food",
+            "To build a house",
+            "To fly an airplane"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Which of the following is true?",
+          "options": [
+            "This is a correct statement",
+            "This is an incorrect statement",
+            "None of the above",
+            "All of the above"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "How long does it take to master this topic?",
+          "options": [
+            "A few days",
+            "A few weeks depending on effort",
+            "It is impossible",
+            "One minute"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What is the next step after finishing this course?",
+          "options": [
+            "Stop learning",
+            "Practice and build projects",
+            "Forget everything",
+            "Sleep"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "title": "JavaScript Essentials",
+    "description": "Learn modern JavaScript programming",
+    "category": "frontend",
+    "image": "../assets/js.jpeg",
+    "icon": "<i class=\"fa-solid fa-code text-primary fs-1\"></i>",
+    "price": "$49.99",
+    "lessons": [
+      {
+        "id": 1,
+        "title": "Lesson 1: Variables and Data Types",
+        "description": "Understanding JavaScript fundamentals",
+        "content": "<p>JavaScript is a scripting or programming language that allows you to implement complex features on web pages. We will start with the absolute basics: declaring variables using let and const.</p> <p>You will learn about primitive data types like Strings, Numbers, and Booleans, as well as complex types like Arrays and Objects, laying the foundation for all JavaScript logic.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      },
+      {
+        "id": 2,
+        "title": "Lesson 2: Functions and Scope",
+        "description": "Working with functions and closures",
+        "content": "<p>A JavaScript function is a block of code designed to perform a particular task. A function is executed when 'something' invokes it (calls it). We'll look at function declarations, expressions, and arrow functions.</p> <p>We will also demystify scope and closures—a closure is the combination of a function bundled together (enclosed) with references to its surrounding state (the lexical environment). In other words, a closure gives you access to an outer function's scope from an inner function.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      },
+      {
+        "id": 3,
+        "title": "Lesson 3: DOM Manipulation",
+        "description": "Interacting with HTML elements",
+        "content": "<p> The Document Object Model (DOM) is a programming interface for web documents. It represents the page so that programs can change the document structure, style, and content. The DOM represents the document as nodes and objects.</p> <p>You'll learn how to select elements using querySelector and getElementById, manipulate their classes, styles, and innerHTML, and listen for user events like clicks and key presses.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      },
+      {
+        "id": 4,
+        "title": "Lesson 4: Async JavaScript",
+        "description": "Promises, async/await and API calls",
+        "content": "<p>Asynchronous JavaScript allows your program to start a potentially long-running task and still be able to be responsive to other events while that task runs, rather than having to wait until that task has finished.</p> <p>We'll explore Promises as a cleaner alternative to callbacks, and the modern async/await syntax. Finally, we'll use the fetch API to make HTTP requests and retrieve data from external servers.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      }
+    ],
+    "quiz": {
+      "questions": [
+        {
+          "question": "What is the main purpose of JavaScript Essentials?",
+          "options": [
+            "To learn development skills",
+            "To cook food",
+            "To build a house",
+            "To fly an airplane"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Which of the following is true?",
+          "options": [
+            "This is a correct statement",
+            "This is an incorrect statement",
+            "None of the above",
+            "All of the above"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "How long does it take to master this topic?",
+          "options": [
+            "A few days",
+            "A few weeks depending on effort",
+            "It is impossible",
+            "One minute"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What is the next step after finishing this course?",
+          "options": [
+            "Stop learning",
+            "Practice and build projects",
+            "Forget everything",
+            "Sleep"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "title": "React Development",
+    "description": "Build modern web apps with React",
+    "category": "frontend",
+    "image": "../assets/reactjs-article.webp",
+    "icon": "<i class=\"fa-solid fa-code text-primary fs-1\"></i>",
+    "price": "$59.99",
+    "lessons": [
+      {
+        "id": 1,
+        "title": "Lesson 1: React Basics",
+        "description": "Components, props, and state",
+        "content": "<p>React is a JavaScript library for building user interfaces. It lets you compose complex UIs from small and isolated pieces of code called 'components'. We'll learn how to create functional components.</p> <p>You'll discover how to pass data down the component tree using 'props', and how components can maintain and update their own internal 'state' to make the UI interactive and responsive to user input.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      },
+      {
+        "id": 2,
+        "title": "Lesson 2: Hooks in React",
+        "description": "useState, useEffect, and custom hooks",
+        "content": "<p>Hooks let you use state and other React features without writing a class. We'll do a deep dive into useState for managing local state variables within functional components.</p> <p>We will also cover useEffect for performing side effects (like data fetching or DOM manipulation) in function components, and discuss the rules of hooks and how to build your own custom hooks to share logic.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      },
+      {
+        "id": 3,
+        "title": "Lesson 3: React Router",
+        "description": "Building multi-page applications",
+        "content": "<p>React Router is a standard library for routing in React. It enables the navigation among views of various components in a React Application, allows changing the browser URL, and keeps the UI in sync with the URL.</p> <p>You'll learn how to set up routes, use the Link component to navigate between 'pages' without triggering full browser reloads, and handle dynamic URL parameters.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      },
+      {
+        "id": 4,
+        "title": "Lesson 4: State Management",
+        "description": "Context API and advanced patterns",
+        "content": "<p>In a typical React application, data is passed top-down via props, but this can be cumbersome for certain types of props that are required by many components. Context provides a way to share values like these between components without having to explicitly pass a prop through every level of the tree.</p> <p>We'll look at the Context API and explore when to use it versus robust third-party state management libraries like Redux or Zustand.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      }
+    ],
+    "quiz": {
+      "questions": [
+        {
+          "question": "What is the main purpose of React Development?",
+          "options": [
+            "To learn development skills",
+            "To cook food",
+            "To build a house",
+            "To fly an airplane"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Which of the following is true?",
+          "options": [
+            "This is a correct statement",
+            "This is an incorrect statement",
+            "None of the above",
+            "All of the above"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "How long does it take to master this topic?",
+          "options": [
+            "A few days",
+            "A few weeks depending on effort",
+            "It is impossible",
+            "One minute"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What is the next step after finishing this course?",
+          "options": [
+            "Stop learning",
+            "Practice and build projects",
+            "Forget everything",
+            "Sleep"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "title": "Node.js Backend",
+    "description": "Server-side JavaScript development",
+    "category": "backend",
+    "image": "../assets/NODEJS.webp",
+    "icon": "<i class=\"fa-solid fa-server text-primary fs-1\"></i>",
+    "price": "$54.99",
+    "lessons": [
+      {
+        "id": 1,
+        "title": "Lesson 1: Node.js Fundamentals",
+        "description": "Introduction to server-side JavaScript",
+        "content": "<p>Node.js is a free, open-sourced, cross-platform JavaScript run-time environment that lets developers write command line tools and server-side scripts outside of a browser. We'll start by exploring the V8 JavaScript engine that powers Node.</p> <p>You will learn about the event-driven, non-blocking I/O model that makes Node.js lightweight and efficient, perfect for data-intensive real-time applications that run across distributed devices.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      },
+      {
+        "id": 2,
+        "title": "Lesson 2: Express.js Framework",
+        "description": "Building web servers with Express",
+        "content": "<p>Express is a minimal and flexible Node.js web application framework that provides a robust set of features for web and mobile applications. It facilitates the rapid development of Node based Web applications.</p> <p>We'll set up a basic Express server, understand routing mechanisms to handle different HTTP verbs (GET, POST, PUT, DELETE), and look into middleware functions that have access to the request and response objects.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      },
+      {
+        "id": 3,
+        "title": "Lesson 3: RESTful APIs",
+        "description": "Creating REST API endpoints",
+        "content": "<p>REST (Representational State Transfer) is an architectural style for providing standards between computer systems on the web. We will build an API that adheres to these design principles using Node and Express.</p> <p>You'll learn how to structure your routes, parse incoming JSON request bodies, return appropriate HTTP status codes, and handle errors gracefully within your endpoint logic.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      },
+      {
+        "id": 4,
+        "title": "Lesson 4: Authentication",
+        "description": "Implementing user authentication",
+        "content": "<p>Securing your backend is critical. In this lesson, we will cover the basics of authentication (verifying who a user is) and authorization (verifying what they have access to).</p> <p>We will implement JSON Web Tokens (JWT) for stateless authentication. You will learn how to hash passwords securely using bcrypt, generate JWTs upon successful login, and protect specific routes by verifying the token.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      }
+    ],
+    "quiz": {
+      "questions": [
+        {
+          "question": "What is the main purpose of Node.js Backend?",
+          "options": [
+            "To learn development skills",
+            "To cook food",
+            "To build a house",
+            "To fly an airplane"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Which of the following is true?",
+          "options": [
+            "This is a correct statement",
+            "This is an incorrect statement",
+            "None of the above",
+            "All of the above"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "How long does it take to master this topic?",
+          "options": [
+            "A few days",
+            "A few weeks depending on effort",
+            "It is impossible",
+            "One minute"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What is the next step after finishing this course?",
+          "options": [
+            "Stop learning",
+            "Practice and build projects",
+            "Forget everything",
+            "Sleep"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "title": "Python Programming",
+    "description": "Learn Python for backend development",
+    "category": "backend",
+    "image": "../assets/python.jpeg",
+    "icon": "<i class=\"fa-solid fa-server text-primary fs-1\"></i>",
+    "price": "$49.99",
+    "lessons": [
+      {
+        "id": 1,
+        "title": "Lesson 1: Python Basics",
+        "description": "Variables, data types, and operators",
+        "content": "<p>Python is a high-level, interpreted, general-purpose programming language. Its design philosophy emphasizes code readability with the use of significant indentation. We'll start with fundamental Python syntax.</p> <p>You'll learn about dynamic typing, basic data structures like lists, tuples, dictionaries, and sets, and how to use control flow statements like if/else, for loops, and while loops.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      },
+      {
+        "id": 2,
+        "title": "Lesson 2: Object-Oriented Python",
+        "description": "Classes, objects, and inheritance",
+        "content": "<p>Object-oriented programming (OOP) is a programming paradigm based on the concept of 'objects', which can contain data and code. Python is highly object-oriented.</p> <p>We will define classes utilizing the __init__ method for initialization, create instance objects, define methods, and explore concepts like inheritance to create new classes built upon existing ones, and polymorphism.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      },
+      {
+        "id": 3,
+        "title": "Lesson 3: Django Framework",
+        "description": "Web development with Django",
+        "content": "<p>Django is a high-level Python web framework that encourages rapid development and clean, pragmatic design. It's built by experienced developers to take care of much of the hassle of web development.</p> <p>You'll learn about the Model-View-Template (MVT) architecture. We'll define models to represent database tables, views to handle request logic, and templates to render HTML to the user.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      },
+      {
+        "id": 4,
+        "title": "Lesson 4: Database Integration",
+        "description": "Working with databases in Python",
+        "content": "<p>Connecting Python applications to databases is essential for modern software. We'll look at the Django Object-Relational Mapper (ORM), which allows you to interact with your database, like you would with SQL. In other words, it's a way to create, retrieve, update and delete records in your database using Python.</p> <p>We'll also look at writing raw SQL queries using adapters like psycopg2 or sqlite3 for times when an ORM isn't available or sufficient.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      }
+    ],
+    "quiz": {
+      "questions": [
+        {
+          "question": "What is the main purpose of Python Programming?",
+          "options": [
+            "To learn development skills",
+            "To cook food",
+            "To build a house",
+            "To fly an airplane"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Which of the following is true?",
+          "options": [
+            "This is a correct statement",
+            "This is an incorrect statement",
+            "None of the above",
+            "All of the above"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "How long does it take to master this topic?",
+          "options": [
+            "A few days",
+            "A few weeks depending on effort",
+            "It is impossible",
+            "One minute"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What is the next step after finishing this course?",
+          "options": [
+            "Stop learning",
+            "Practice and build projects",
+            "Forget everything",
+            "Sleep"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "title": "Database Design",
+    "description": "Master SQL and database management",
+    "category": "backend",
+    "image": "../assets/database design.webp",
+    "icon": "<i class=\"fa-solid fa-server text-primary fs-1\"></i>",
+    "price": "$44.99",
+    "lessons": [
+      {
+        "id": 1,
+        "title": "Lesson 1: SQL Fundamentals",
+        "description": "Basic SQL queries and commands",
+        "content": "<p>SQL (Structured Query Language) is a standard language for storing, manipulating and retrieving data in databases. A relational database defines relationships in the form of tables.</p> <p>We will cover the fundamental CRUD operations: CREATE (INSERT), READ (SELECT), UPDATE, and DELETE. You'll learn how to filter records using the WHERE clause and sort results using ORDER BY.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      },
+      {
+        "id": 2,
+        "title": "Lesson 2: Database Normalization",
+        "description": "Designing efficient databases",
+        "content": "<p>Database normalization is the process of structuring a relational database in accordance with a series of so-called normal forms in order to reduce data redundancy and improve data integrity.</p> <p>We'll examine 1NF, 2NF, and 3NF to ensure your tables are logically segmented. You will learn about Primary Keys to uniquely identify records, and Foreign Keys to establish relationships between different tables.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      },
+      {
+        "id": 3,
+        "title": "Lesson 3: Advanced Queries",
+        "description": "Joins, subqueries, and optimization",
+        "content": "<p>A JOIN clause is used to combine rows from two or more tables, based on a related column between them. We will explore INNER JOIN, LEFT JOIN, RIGHT JOIN, and FULL OUTER JOIN.</p> <p>You'll also learn how to write queries within queries (subqueries), use aggregate functions like COUNT and SUM with GROUP BY, and understand the role of indexes in speeding up query execution times.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      },
+      {
+        "id": 4,
+        "title": "Lesson 4: NoSQL Databases",
+        "description": "MongoDB and document databases",
+        "content": "<p>NoSQL databases format data differently than relational tables. They provide flexible schemas and scale easily. We will focus on MongoDB, a popular document database.</p> <p>You will learn about JSON-like documents and collections, how they differ from rows and tables, and how to perform basic MongoDB operations using the Mongo shell and Mongoose ODM.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      }
+    ],
+    "quiz": {
+      "questions": [
+        {
+          "question": "What is the main purpose of Database Design?",
+          "options": [
+            "To learn development skills",
+            "To cook food",
+            "To build a house",
+            "To fly an airplane"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Which of the following is true?",
+          "options": [
+            "This is a correct statement",
+            "This is an incorrect statement",
+            "None of the above",
+            "All of the above"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "How long does it take to master this topic?",
+          "options": [
+            "A few days",
+            "A few weeks depending on effort",
+            "It is impossible",
+            "One minute"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What is the next step after finishing this course?",
+          "options": [
+            "Stop learning",
+            "Practice and build projects",
+            "Forget everything",
+            "Sleep"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "title": "API Development",
+    "description": "Build RESTful APIs and web services",
+    "category": "backend",
+    "image": "../assets/api-developments.webp",
+    "icon": "<i class=\"fa-solid fa-server text-primary fs-1\"></i>",
+    "price": "$52.99",
+    "lessons": [
+      {
+        "id": 1,
+        "title": "Lesson 1: REST API Principles",
+        "description": "Understanding RESTful architecture",
+        "content": "<p>REST relies on stateless, client-server, cacheable communications protocols -- usually the HTTP protocol. RESTful applications use HTTP requests to post data (create and/or update), read data (e.g., make queries), and delete data.</p> <p>We will discuss resource naming conventions, the significance of HTTP verbs and standard status codes, and designing APIs that are intuitive for consumers.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      },
+      {
+        "id": 2,
+        "title": "Lesson 2: API Security",
+        "description": "Authentication and authorization",
+        "content": "<p>Securing API access is paramount. This lesson distinguishes between Authentication (are you who you say you are?) and Authorization (are you allowed to do this?).</p> <p>We will cover various security strategies including API keys, OAuth 2.0 flows, and role-based access control (RBAC) to ensure users can only access data appropriate for their permission level.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      },
+      {
+        "id": 3,
+        "title": "Lesson 3: GraphQL Basics",
+        "description": "Introduction to GraphQL APIs",
+        "content": "<p>GraphQL is a query language for APIs and a runtime for fulfilling those queries with your existing data. GraphQL provides a complete and understandable description of the data in your API.</p> <p>Unlike REST APIs with multiple endpoints, GraphQL exposes a single endpoint. You'll learn how clients can request exactly what they need and nothing more, reducing over-fetching and under-fetching problems.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      },
+      {
+        "id": 4,
+        "title": "Lesson 4: API Documentation",
+        "description": "Creating API documentation with Swagger",
+        "content": "<p>An API is only as good as its documentation. Swagger is a suite of API developer tools from SmartBear Software and a former specification upon which the OpenAPI Specification is based.</p> <p>You will learn how to write OpenAPI specifications to document your endpoints, models, parameters, and responses, providing a beautiful, interactive web UI for developers to test your API.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      }
+    ],
+    "quiz": {
+      "questions": [
+        {
+          "question": "What is the main purpose of API Development?",
+          "options": [
+            "To learn development skills",
+            "To cook food",
+            "To build a house",
+            "To fly an airplane"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Which of the following is true?",
+          "options": [
+            "This is a correct statement",
+            "This is an incorrect statement",
+            "None of the above",
+            "All of the above"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "How long does it take to master this topic?",
+          "options": [
+            "A few days",
+            "A few weeks depending on effort",
+            "It is impossible",
+            "One minute"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What is the next step after finishing this course?",
+          "options": [
+            "Stop learning",
+            "Practice and build projects",
+            "Forget everything",
+            "Sleep"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": 9,
+    "title": "React Native",
+    "description": "Build mobile apps with React Native",
+    "category": "mobile",
+    "image": "../assets/REACT NATIVE.png",
+    "icon": "<i class=\"fa-solid fa-mobile-screen text-primary fs-1\"></i>",
+    "price": "$64.99",
+    "lessons": [
+      {
+        "id": 1,
+        "title": "Lesson 1: React Native Setup",
+        "description": "Setting up your development environment",
+        "content": "<p>React Native is an open-source UI software framework created by Meta Platforms, Inc. It is used to develop applications for Android, iOS, and more by enabling developers to use the React framework along with native platform capabilities.</p> <p>We'll walk through initializing a new project using the React Native CLI or Expo, setting up Xcode for iOS simulation, and Android Studio for Android emulators.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      },
+      {
+        "id": 2,
+        "title": "Lesson 2: Mobile Components",
+        "description": "Using React Native components",
+        "content": "<p>React Native introduces its own set of core components that map directly to the platform's native UI building blocks. We'll explore View, Text, Image, TextInput, and ScrollView.</p> <p>You will learn how to style these components using StyleSheet (which is similar to CSS but uses JavaScript objects), and how to handle user presses using TouchableOpacity and Button components.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      },
+      {
+        "id": 3,
+        "title": "Lesson 3: Navigation",
+        "description": "Implementing screen navigation",
+        "content": "<p>Unlike a web browser, mobile apps don't have built-in routing. We'll use React Navigation, the most popular routing solution for React Native apps.</p> <p>You'll learn how to set up Stack Navigators for transition-based routing, Tab Navigators for persistent bottom tabs, and Drawer Navigators for side menus, enabling rich, multi-screen experiences.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      },
+      {
+        "id": 4,
+        "title": "Lesson 4: Publishing Apps",
+        "description": "Deploying to app stores",
+        "content": "<p>Publishing your app is the final step. We'll examine the specific requirements and processes for both major platforms.</p> <p>For iOS, this means provisioning profiles, configuring App Store Connect, and submitting via Xcode. For Android, you'll learn about generating signed APKs or App Bundles (AAB) and uploading them to the Google Play Console.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      }
+    ],
+    "quiz": {
+      "questions": [
+        {
+          "question": "What is the main purpose of React Native?",
+          "options": [
+            "To learn development skills",
+            "To cook food",
+            "To build a house",
+            "To fly an airplane"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Which of the following is true?",
+          "options": [
+            "This is a correct statement",
+            "This is an incorrect statement",
+            "None of the above",
+            "All of the above"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "How long does it take to master this topic?",
+          "options": [
+            "A few days",
+            "A few weeks depending on effort",
+            "It is impossible",
+            "One minute"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What is the next step after finishing this course?",
+          "options": [
+            "Stop learning",
+            "Practice and build projects",
+            "Forget everything",
+            "Sleep"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": 10,
+    "title": "Flutter Development",
+    "description": "Create beautiful mobile apps with Flutter",
+    "category": "mobile",
+    "image": "../assets/Flutter-App-development.jpg",
+    "icon": "<i class=\"fa-solid fa-mobile-screen text-primary fs-1\"></i>",
+    "price": "$59.99",
+    "lessons": [
+      {
+        "id": 1,
+        "title": "Lesson 1: Flutter Basics",
+        "description": "Widgets and layouts in Flutter",
+        "content": "<p>Flutter is Google's UI toolkit for building natively compiled applications for mobile, web, and desktop from a single codebase. In Flutter, almost everything is a Widget.</p> <p>We will examine the difference between Stateless and Stateful widgets. You'll learn how to structure your app's UI using layout widgets like Container, Row, Column, Stack, and ListView to create responsive designs.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      },
+      {
+        "id": 2,
+        "title": "Lesson 2: State Management",
+        "description": "Provider and state patterns",
+        "content": "<p>Managing state in complex Flutter applications requires structural patterns. While setState works for local state, we need solutions for app-wide state.</p> <p>We will explore the Provider package, a wrapper around InheritedWidget to make them easier to use and more reusable. You will learn how to expose data to your widget tree and listen to changes reactively without prop-drilling.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      },
+      {
+        "id": 3,
+        "title": "Lesson 3: Flutter Animations",
+        "description": "Creating smooth animations",
+        "content": "<p>Flutter makes it easy to add impressive animations to your app. We'll cover both implicit animations, which are easy to use, and explicit animations, which offer more control.</p> <p>You'll learn how to use widgets like AnimatedContainer and AnimatedOpacity for simple transitions, and AnimationController with Tween objects for complex, coordinated movement across multiple widgets.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      },
+      {
+        "id": 4,
+        "title": "Lesson 4: API Integration",
+        "description": "Connecting to backend services",
+        "content": "<p>Modern apps need to communicate with the outside world. We'll learn how to integrate REST APIs in a Flutter application.</p> <p>We will use the http package to make requests, parse JSON responses into Dart models utilizing factory constructors, and handle asynchronous data loading gracefully in the UI using the FutureBuilder widget.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      }
+    ],
+    "quiz": {
+      "questions": [
+        {
+          "question": "What is the main purpose of Flutter Development?",
+          "options": [
+            "To learn development skills",
+            "To cook food",
+            "To build a house",
+            "To fly an airplane"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Which of the following is true?",
+          "options": [
+            "This is a correct statement",
+            "This is an incorrect statement",
+            "None of the above",
+            "All of the above"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "How long does it take to master this topic?",
+          "options": [
+            "A few days",
+            "A few weeks depending on effort",
+            "It is impossible",
+            "One minute"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What is the next step after finishing this course?",
+          "options": [
+            "Stop learning",
+            "Practice and build projects",
+            "Forget everything",
+            "Sleep"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": 11,
+    "title": "iOS Development",
+    "description": "Build native iOS apps with Swift",
+    "category": "mobile",
+    "image": "../assets/IOS.webp",
+    "icon": "<i class=\"fa-solid fa-mobile-screen text-primary fs-1\"></i>",
+    "price": "$69.99",
+    "lessons": [
+      {
+        "id": 1,
+        "title": "Lesson 1: Swift Fundamentals",
+        "description": "Introduction to Swift programming",
+        "content": "<p>Swift is a powerful and intuitive programming language for macOS, iOS, watchOS, and tvOS. We'll start with Swift fundamentals in Xcode Playgrounds.</p> <p>You'll learn about variables, let constants, Optionals (and safe unwrapping), control flow, and defining functions and closures. Swift's strong typing helps you catch errors early in the development cycle.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      },
+      {
+        "id": 2,
+        "title": "Lesson 2: UIKit Basics",
+        "description": "Building user interfaces",
+        "content": "<p>UIKit is the traditional framework for building iOS apps. It provides the window and view architecture for implementing your interface.</p> <p>We will explore ViewControllers, Storyboards, and Interface Builder. You'll learn how to use Auto Layout to define rules (constraints) that dictate how your views adapt to different screen sizes and orientations.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      },
+      {
+        "id": 3,
+        "title": "Lesson 3: SwiftUI",
+        "description": "Modern declarative UI framework",
+        "content": "<p>SwiftUI is Apple's modern, declarative UI framework. With a declarative syntax, you simply state what your user interface should do.</p> <p>We'll compare SwiftUI to UIKit, learning how to build views composed of smaller views like Text, VStack, and HStack. We'll also cover state management properties like @State and @Binding to drive UI updates automatically.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      },
+      {
+        "id": 4,
+        "title": "Lesson 4: App Store Submission",
+        "description": "Publishing your iOS app",
+        "content": "<p>Getting your app onto the App Store requires a series of specific steps through Apple's developer portals.</p> <p>We will walk through creating certificates and provisioning profiles in the Apple Developer Center, handling app icons and capabilities, archiving your project in Xcode, and finally submitting it for review via App Store Connect.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      }
+    ],
+    "quiz": {
+      "questions": [
+        {
+          "question": "What is the main purpose of iOS Development?",
+          "options": [
+            "To learn development skills",
+            "To cook food",
+            "To build a house",
+            "To fly an airplane"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Which of the following is true?",
+          "options": [
+            "This is a correct statement",
+            "This is an incorrect statement",
+            "None of the above",
+            "All of the above"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "How long does it take to master this topic?",
+          "options": [
+            "A few days",
+            "A few weeks depending on effort",
+            "It is impossible",
+            "One minute"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What is the next step after finishing this course?",
+          "options": [
+            "Stop learning",
+            "Practice and build projects",
+            "Forget everything",
+            "Sleep"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": 12,
+    "title": "Android Development",
+    "description": "Create Android apps with Kotlin",
+    "category": "mobile",
+    "image": "../assets/ANDROID.jpg",
+    "icon": "<i class=\"fa-solid fa-mobile-screen text-primary fs-1\"></i>",
+    "price": "$69.99",
+    "lessons": [
+      {
+        "id": 1,
+        "title": "Lesson 1: Kotlin Basics",
+        "description": "Learning Kotlin programming language",
+        "content": "<p>Kotlin is a modern, statically typed programming language used by over 60% of professional Android developers that helps boost productivity, developer satisfaction, and code safety.</p> <p>We will cover Kotlin basics, including null safety, data classes, extension functions, and concise lambda expressions, contrasting it with Java syntax where appropriate.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      },
+      {
+        "id": 2,
+        "title": "Lesson 2: Android Studio",
+        "description": "Working with Android Studio IDE",
+        "content": "<p>Android Studio is the official Integrated Development Environment (IDE) for Android app development, based on IntelliJ IDEA.</p> <p>You'll learn how to navigate the IDE, manage Grade dependencies, use the visual layout editor for creating XML interfaces, and leverage the powerful Android Emulator for testing your apps across various virtual device profiles.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      },
+      {
+        "id": 3,
+        "title": "Lesson 3: Jetpack Compose",
+        "description": "Modern Android UI toolkit",
+        "content": "<p>Jetpack Compose is Android's modern toolkit for building native UI. It simplifies and accelerates UI development on Android with less code, powerful tools, and intuitive Kotlin APIs.</p> <p>We'll shift from imperative XML layouts to a declarative paradigm. You will discover how to build composable functions, manage state hoisting, and create beautiful reactive interfaces efficiently.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      },
+      {
+        "id": 4,
+        "title": "Lesson 4: Google Play",
+        "description": "Publishing to Google Play Store",
+        "content": "<p>To share your Android application with the world, you must publish it through the Google Play Store.</p> <p>We will review app store optimization basics, how to generate a signed Android App Bundle (AAB), creating a release within the Google Play Console, and navigating the review and rollout phases for production users.</p>",
+        "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+      }
+    ],
+    "quiz": {
+      "questions": [
+        {
+          "question": "What is the main purpose of Android Development?",
+          "options": [
+            "To learn development skills",
+            "To cook food",
+            "To build a house",
+            "To fly an airplane"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Which of the following is true?",
+          "options": [
+            "This is a correct statement",
+            "This is an incorrect statement",
+            "None of the above",
+            "All of the above"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "How long does it take to master this topic?",
+          "options": [
+            "A few days",
+            "A few weeks depending on effort",
+            "It is impossible",
+            "One minute"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What is the next step after finishing this course?",
+          "options": [
+            "Stop learning",
+            "Practice and build projects",
+            "Forget everything",
+            "Sleep"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,38 @@
+[
+    {
+        "id": 0,
+        "username": "admin",
+        "password": "admin2024",
+        "email": "admin@coursella.com",
+        "gender": "male",
+        "courses": [],
+        "role": "admin"
+    },
+    {
+        "id": 1,
+        "username": "ahmed",
+        "password": "ahmed123",
+        "email": "ahmed@example.com",
+        "gender": "male",
+        "courses": [],
+        "role": "user"
+    },
+    {
+        "id": 2,
+        "username": "sara",
+        "password": "sara456",
+        "email": "sara@example.com",
+        "gender": "female",
+        "courses": [],
+        "role": "user"
+    },
+    {
+        "id": 3,
+        "username": "mohamed",
+        "password": "mo789",
+        "email": "mohamed@example.com",
+        "gender": "male",
+        "courses": [],
+        "role": "user"
+    }
+]

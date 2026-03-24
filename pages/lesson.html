@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <title>Coursella - Lesson</title>
+    <style>
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            background-color: #f8f9fa;
+        }
+
+        .main-content {
+            flex-grow: 1;
+            margin-top: 100px;
+            padding-bottom: 50px;
+        }
+
+        .video-container {
+            width: 100%;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            margin-bottom: 2rem;
+            background: #000;
+        }
+
+        .video-container video {
+            width: 100%;
+            display: block;
+            max-height: 600px;
+        }
+
+        .lesson-content {
+            background: #fff;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+
+<body>
+    <script src="../components/navbar.js"></script>
+
+    <div class="main-content container">
+        <a href="profile.html" class="btn btn-outline-secondary mb-4"><i class="fa-solid fa-arrow-left me-2"></i>Back
+            to Courses</a>
+
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <h2 id="course-title" class="text-muted fs-5 mb-3"></h2>
+                <h1 id="lesson-title" class="fw-bold text-dark mb-4">Loading...</h1>
+
+                <div class="video-container">
+                    <video id="lesson-video" controls>
+                        <source id="lesson-video-source" src="" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+
+                <div class="lesson-content mb-5">
+                    <div id="lesson-text" class="fs-5 text-secondary lh-lg"></div>
+                </div>
+
+                <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-3 bg-white p-4 rounded-3 shadow-sm"
+                    id="navigation-buttons">
+                    <button id="prev-btn" class="btn btn-outline-primary px-4 py-2" disabled><i
+                            class="fa-solid fa-chevron-left me-2"></i>Previous Lesson</button>
+                    <div id="next-action-container">
+                        <button id="next-btn" class="btn btn-primary px-4 py-2">Next Lesson<i
+                                class="fa-solid fa-chevron-right ms-2"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../components/footer.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../scripts/lesson.js"></script>
+</body>
+
+</html>

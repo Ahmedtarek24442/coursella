@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../css/myCourses.css">
+    <title>Coursella - My Profile</title>
+</head>
+
+<body class="bg-light">
+
+    <!-- Navbar -->
+    <script src="../components/navbar.js"></script>
+
+    <!-- Info Section -->
+    <section class="info py-5" style="margin-top: 70px;">
+        <div
+            class="container d-flex flex-column flex-md-row align-items-center justify-content-center gap-4 text-center text-md-start">
+            <img id="user-image" class="rounded-circle shadow-sm">
+            <div>
+                <h1 id="username" class="mb-2 fw-bold text-dark"></h1>
+                <p id="user-email" class="text-muted fs-5 mb-2"></p>
+                <p id="user-courses-count" class="fs-5 fw-bold text-primary mb-0"></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Accordion Section -->
+    <section class="py-5" id="my-courses">
+        <div class="container px-4">
+            <h2 class="mb-5 fw-bold text-primary">My Courses</h2>
+
+            <!-- Dynamic Content Injection Container -->
+            <div id="my-courses-container">
+                <!-- Rendered dynamically via js -->
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <script src="../components/footer.js"></script>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="../scripts/myCourses.js"></script>
+</body>
+
+</html>

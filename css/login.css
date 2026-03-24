@@ -1,0 +1,85 @@
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg,
+            rgba(79, 70, 229, 0.12) 0%,
+            rgba(250, 204, 21, 0.12) 100%);
+}
+
+/* ── Card ── */
+.login-card {
+    width: 100%;
+    max-width: 440px;
+    background: #fff;
+    border-radius: 0.75rem;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.12);
+    padding: 2.5rem 2rem;
+}
+
+/* ── Brand title ── */
+.brand-title {
+    color: #4f46e5;
+    font-size: 2rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 0.25rem;
+}
+
+/* ── Floating label overrides ── */
+.form-floating>.form-control {
+    height: 3.5rem;
+    padding-top: 1.5rem;
+    padding-bottom: 0.5rem;
+    border-width: 2px;
+}
+
+.form-floating>label {
+    color: #6c757d;
+    transition: all 0.2s ease;
+}
+
+/* Focused / filled label colour */
+.form-floating>.form-control:focus~label,
+.form-floating>.form-control:not(:placeholder-shown)~label {
+    color: #4f46e5;
+}
+
+/* Focus border colour */
+.form-control:focus {
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 0.2rem rgba(79, 70, 229, 0.2);
+}
+
+/* ── Submit button ── */
+.btn-primary-custom {
+    background-color: #4f46e5;
+    border-color: #4f46e5;
+    color: #fff;
+    width: 100%;
+    padding: 0.75rem;
+    font-size: 1rem;
+    font-weight: 500;
+    border-radius: 0.5rem;
+    transition: background-color 0.2s ease;
+}
+
+.btn-primary-custom:hover {
+    background-color: rgba(79, 70, 229, 0.88);
+    border-color: rgba(79, 70, 229, 0.88);
+}
+
+/* ── Register link ── */
+.register-link {
+    background: none;
+    border: none;
+    padding: 0;
+    color: #4f46e5;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.register-link:hover {
+    text-decoration: underline;
+}

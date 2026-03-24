@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coursella - Home</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome for Icons (Stars) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="../css/home.css">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <script src="../components/navbar.js"></script>
+
+  <!-- Hero Section -->
+  <section class="hero-section d-flex align-items-center justify-content-center text-center">
+    <div class="container px-4">
+      <h1 class="display-5 fw-bold mb-4 text-white">
+        Welcome to Coursella, the best educational site for courses
+      </h1>
+      <p class="lead mb-5 mx-auto text-white opacity-75" style="max-width: 700px;">
+        Unlock your potential with our comprehensive courses. Learn from industry experts
+        and advance your career with practical skills that matter.
+      </p>
+      <div class="d-flex gap-3 justify-content-center flex-wrap">
+        <button id="view-courses-btn" class="btn btn-light text-main fw-semibold px-4 py-2 hover-bg-light">
+          View Courses
+        </button>
+        <button id="about-us-btn" class="btn btn-outline-light fw-semibold px-4 py-2 border-2 hover-text-main">
+          About Us
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us Section -->
+  <section id="about" class="py-5 bg-light">
+    <div class="container py-5 px-4">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <img
+            src="https://images.unsplash.com/photo-1739298061740-5ed03045b280?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxvZmZpY2UlMjB0ZWFtJTIwY29sbGFib3JhdGlvbnxlbnwxfHx8fDE3NzMyMDI3ODR8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+            alt="About Us" class="img-fluid rounded-3 shadow-lg object-fit-cover w-100 h-100"
+            style="min-height: 400px; max-height: 400px;">
+        </div>
+        <div class="col-lg-6">
+          <h2 class="mb-4 fw-bold text-main">About Us</h2>
+          <ul class="list-unstyled d-flex flex-column gap-4 mb-0">
+            <li class="d-flex align-items-start gap-3">
+              <span class="text-main mt-1" style="font-size: 0.6rem;">
+                <i class="fa-solid fa-circle"></i>
+              </span>
+              <div>
+                <h5 class="mb-2 fw-bold">Who are we?</h5>
+                <p class="text-secondary mb-0">
+                  We are a leading educational platform dedicated to providing high-quality
+                  online courses for learners worldwide.
+                </p>
+              </div>
+            </li>
+            <li class="d-flex align-items-start gap-3">
+              <span class="text-main mt-1" style="font-size: 0.6rem;">
+                <i class="fa-solid fa-circle"></i>
+              </span>
+              <div>
+                <h5 class="mb-2 fw-bold">Our vision</h5>
+                <p class="text-secondary mb-0">
+                  To empower individuals with the skills and knowledge they need to succeed
+                  in the digital age and beyond.
+                </p>
+              </div>
+            </li>
+            <li class="d-flex align-items-start gap-3">
+              <span class="text-main mt-1" style="font-size: 0.6rem;">
+                <i class="fa-solid fa-circle"></i>
+              </span>
+              <div>
+                <h5 class="mb-2 fw-bold">Where to find us?</h5>
+                <p class="text-secondary mb-0">
+                  We're online 24/7, accessible from anywhere in the world. Connect with us
+                  through our website and social media platforms.
+                </p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="py-5">
+    <div class="container py-5 px-4">
+      <h2 class="text-center mb-5 fw-bold text-main">What Our Students Say</h2>
+
+      <div class="row g-4">
+        <!-- Testimonial 1 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 border-0 shadow-sm p-4 hover-shadow transition">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <img
+                src="https://images.unsplash.com/photo-1522199899308-2eef382e2158?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjB3b21hbiUyMGJ1c2luZXNzfGVufDF8fHx8MTc3MzIxMzUyNHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+                alt="Sarah Johnson" class="rounded-circle object-fit-cover" width="64" height="64">
+              <div>
+                <h5 class="mb-1 fw-bold fs-6">Sarah Johnson</h5>
+                <div class="text-warning small d-flex gap-1">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+              </div>
+            </div>
+            <p class="card-text text-secondary mb-0">
+              Coursella has transformed my career. The courses are well-structured and easy to follow.
+            </p>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 border-0 shadow-sm p-4 hover-shadow transition">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <img
+                src="https://images.unsplash.com/photo-1746791006255-6337e86080f0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBtYW4lMjBidXNpbmVzc3xlbnwxfHx8fDE3NzMxOTg5MjF8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+                alt="Michael Chen" class="rounded-circle object-fit-cover" width="64" height="64">
+              <div>
+                <h5 class="mb-1 fw-bold fs-6">Michael Chen</h5>
+                <div class="text-warning small d-flex gap-1">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+              </div>
+            </div>
+            <p class="card-text text-secondary mb-0">
+              Best educational platform I've used. Great content and excellent instructors!
+            </p>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 border-0 shadow-sm p-4 hover-shadow transition">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <img
+                src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx5b3VuZyUyMHByb2Zlc3Npb25hbCUyMHdvbWFufGVufDF8fHx8MTc3MzE4NDg5MHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+                alt="Emma Williams" class="rounded-circle object-fit-cover" width="64" height="64">
+              <div>
+                <h5 class="mb-1 fw-bold fs-6">Emma Williams</h5>
+                <div class="text-warning small d-flex gap-1">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star text-light"></i>
+                </div>
+              </div>
+            </div>
+            <p class="card-text text-secondary mb-0">
+              I learned web development from scratch. Now I'm building professional websites!
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <script src="../components/footer.js"></script>
+
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Custom JS -->
+  <script src="../scripts/home.js"></script>
+</body>
+
+</html>
